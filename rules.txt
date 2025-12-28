@@ -1,0 +1,10 @@
+! Huawei TV Whitelist Rules
+! Created for AdGuard Home
+@@||update.dbankcloud.com^
+@@||appcenter.dbankcloud.cn^
+@@||video.hicloud.com^
+@@||vod.hicloud.com^
+@@||cdn.dbankcloud.cn^
+@@||market.hicloud.com^
+@@||appstore.hicloud.com^
+@@||contentrecommend.union.vip.com^
